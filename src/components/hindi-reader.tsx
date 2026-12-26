@@ -163,10 +163,8 @@ export function HindiReader({ posts }: { posts: HindiPost[] }) {
           )}
           {selected.audio && (
             <div className="mt-5 flex flex-col gap-2 rounded-xl border border-rose-200/80 dark:border-rose-400/20 bg-rose-50/60 dark:bg-rose-950/20 p-3">
-              <span className="text-sm font-medium text-rose-800 dark:text-rose-200">
-                🎙️ मेरी आवाज़ में सुनें
-              </span>
               <audio
+                aria-label="कविता पाठ"
                 key={selected.slug}
                 controls
                 preload="metadata"
