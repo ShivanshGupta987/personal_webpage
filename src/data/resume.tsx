@@ -17,7 +17,7 @@ export const DATA = {
   description:
     "Shivansh Gupta - AI engineer, full-stack developer, and problem solver building practical products and research-driven systems.",
   aboutHeading:
-    "Interested in the Intersection of Systems and Artificial Intelligence\nSolved 1500+ DSA problems",
+    "Interested in the Intersection of Systems and Artificial Intelligence",
   summary:
     "I am currently working at Ness Digital Engineering India as an AI Engineer. I have completed M.Tech. in Artificial Intelligence from IIT Gandhinagar and B.Tech. in Information Technology from NIT Raipur. One of my key projects is a two-part distributed systems build: a user-space AFS with caching and replication, and a coordinator-worker distributed prime finder layered on top of it.",
   avatarUrl: "",
