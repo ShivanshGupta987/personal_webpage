@@ -1,6 +1,7 @@
 "use client";
 
 import { Flower } from "@/components/flower";
+import { Icons } from "@/components/icons";
 import type { HindiPost } from "@/data/hindi-blog";
 import { ChevronDown } from "lucide-react";
 import { useMemo, useState, useSyncExternalStore } from "react";
@@ -172,6 +173,17 @@ export function HindiReader({ posts }: { posts: HindiPost[] }) {
                 className="w-full"
               />
             </div>
+          )}
+          {selected.youtube && (
+            <a
+              href={selected.youtube.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-3 inline-flex items-center gap-2 text-sm text-rose-700 dark:text-rose-300 hover:underline underline-offset-4"
+            >
+              <Icons.youtube className="size-4 shrink-0" aria-hidden />
+              {selected.youtube.label}
+            </a>
           )}
           <div className="mt-6 flex flex-col gap-5 text-[1.05rem] leading-[1.9] text-foreground/90 whitespace-pre-line">
             {selected.body.map((para, j) => (
